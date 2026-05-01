@@ -1,1 +1,1 @@
-print("Hello from OFFICE laptop")
+print("Hello from OFFICE lappy!")
